@@ -1,0 +1,6 @@
+@minimal_api_veiculos_HostAddress = http://localhost:5084
+
+GET {{minimal_api_veiculos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

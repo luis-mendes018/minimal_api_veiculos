@@ -1,0 +1,53 @@
+# Build
+bin/
+obj/
+out/
+
+# User-specific
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDEs
+.vscode/
+.idea/
+
+# Visual Studio
+*.rsuser
+*.vcxproj.user
+*.vscode
+*.vs/
+
+# Logs
+*.log
+logs/
+
+# Configuração local
+appsettings.Development.json
+appsettings.Local.json
+
+# Pacotes
+*.nupkg
+*.snupkg
+*.nuspec
+*.psmdcp
+*.ps1xml
+*.pdb
+
+# Backup & cache
+*.bak
+*.cache
+*.tmp
+*.dbmdl
+
+# Rider
+*.DotSettings.user
+
+# Test results
+TestResults/
+*.coverage
+*.coveragexml
+
+# Outros
+launchSettings.json
